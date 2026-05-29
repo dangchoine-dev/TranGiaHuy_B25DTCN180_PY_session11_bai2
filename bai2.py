@@ -1,0 +1,21 @@
+employee = {
+    "employee_id": "NV001",
+    "full_name": "Nguyễn Văn An",
+    "department": "Python Backend",
+    "status": "probation"
+}
+employee_id = employee["employee_id"]
+full_name = employee["full_name"]
+employee["status"] = "official"
+employee["base_salary"] = 15000000
+del employee["department"]
+print("Mã nhân viên:", employee_id)
+print("Họ tên nhân viên:", full_name)
+print("Thông tin nhân viên sau xử lý:", employee)
+# Key: employee_id, full_name, department, status
+# employee[0] lỗi vì dictionary không truy cập bằng index, chỉ bằng key
+# employee["name"] lỗi vì không có key name
+# Key đúng: full_name
+# employee["employee_status"] = "official" sai vì key đúng là status
+# append() lỗi vì dictionary không có hàm này
+# del employee["team"] lỗi vì không có key team
